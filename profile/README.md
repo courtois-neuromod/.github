@@ -2,8 +2,8 @@
 
 ## The Courtois Project on Neuronal Modelling
 
-![neuromod logo](https://docs.cneuromod.ca/en/latest/_images/logo_neuromod_black.png)
-![ciusss logo](https://www.cneuromod.ca/about/about/logo_ciusss_white.png)
+![neuromod logo](https://docs.cneuromod.ca/_static/logo_neuromod_white.png)
+![ciusss logo](https://docs.cneuromod.ca/_static/logo_ciusss.png)
 ![udem logo](https://github.com/courtois-neuromod/cneuromod_docs/raw/main/source/img/logo_udem.png)
 
 The Courtois project on Neural Modelling (cneuromod) aims at training artificial neural networks using extensive experimental data on individual human brain activity and behaviour. Six subjects (three women, three men) are getting scanned weekly for five years, for a total of 500 hours of functional data per subject, including functional localizers (vision, language, memory, emotion), movies and video game play. Functional neuroimaging data are collected with both functional magnetic resonance imaging, magnetoencephalography and a variety of sensors (including electrodermal activity and occulometry).
